@@ -250,6 +250,7 @@ Al renovar la IP de la víctima, ahora el atacante le asigna una IP falsa y como
 <br>  
 <img width="480" height="364" alt="image" src="https://github.com/user-attachments/assets/105fb356-7cb1-4591-86bc-9b18a6d8c7bd" />
 <br>  
+<br>  
 <img width="930" height="464" alt="image" src="https://github.com/user-attachments/assets/d3d2580c-4817-4a92-811f-748e0d25dd0e" />
 <br>  
 
