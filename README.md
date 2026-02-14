@@ -1,5 +1,8 @@
 # DHCP Rogue/Spoofing Attack Tool
 
+## Link de video
+https://itlaedudo-my.sharepoint.com/:v:/g/personal/20241159_itla_edu_do/IQBdluXrG5AwS42LCVOaw3kZAfKEnhEbdTXOCS7ntR1DJRE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LahpzJ
+
 ## Descripción
 
 Este es un script que puede ser utilizado como herramienta con fines educativos para realizar un ataque de DHCP Rogue/Spoofing en entornos de laboratorio, utilizando la herramienta Scapy para llevarlo a cabo.
@@ -14,7 +17,8 @@ Implementar un servidor DHCP malicioso que suplante el servidor DHCP legítimo y
 
 ## Topología
 
-![Topología de red](topology-diagram.png)
+<img width="628" height="569" alt="image" src="https://github.com/user-attachments/assets/9592eb8d-1b87-4842-9f6c-3527da623e71" />
+
 
 ## Configuración dispositivos principales
 
@@ -227,25 +231,33 @@ sudo iptables -A FORWARD -j ACCEPT
 
 ### Antes del Ataque
 
-![Antes del ataque](before-attack.png)
+<img width="561" height="98" alt="image" src="https://github.com/user-attachments/assets/d2bb35b9-90ae-4905-94c8-d11231f8e3c6" />
+<br>
 
 Se muestra la IP legítima de la PC víctima, con el Gateway legítimo.
 
 ### Durante el Ataque
-
-![Durante el ataque - Script](during-attack-script.png)
-
-![Durante el ataque - Víctima](during-attack-victim.png)
+<br>
+<img width="736" height="309" alt="image" src="https://github.com/user-attachments/assets/7a6fba25-9e39-41f5-b889-5110d5726f40" />
+<br>
+<img width="678" height="475" alt="image" src="https://github.com/user-attachments/assets/f1a537e6-7408-4aaf-b1ce-859383f584ef" />
+<br>
 
 Al renovar la IP de la víctima, ahora el atacante le asigna una IP falsa y como Gateway obtiene la IP de la máquina atacante.
 
-![Ataque exitoso](attack-success.png)
+<br>
+<img width="480" height="364" alt="image" src="https://github.com/user-attachments/assets/105fb356-7cb1-4591-86bc-9b18a6d8c7bd" />
+<br>
+<img width="930" height="464" alt="image" src="https://github.com/user-attachments/assets/d3d2580c-4817-4a92-811f-748e0d25dd0e" />
+<br>
 
 Desde la máquina atacante, se observa que el ataque fue exitoso.
 
 ### Captura de Tráfico realizada
 
-![Captura de tráfico](traffic-capture.png)
+<br>
+<img width="837" height="109" alt="image" src="https://github.com/user-attachments/assets/976fde43-3e1a-4ee2-9387-ad1ce4e1c5fd" />
+<br>
 
 En otra terminal de la máquina atacante, al ejecutar el comando `sudo tcpdump -i eth1 host 20.24.11.150`, el atacante captura el tráfico que se genera cuando la víctima hace ping a 8.8.8.8, en este caso.
 
