@@ -240,6 +240,7 @@ Se muestra la IP legítima de la PC víctima, con el Gateway legítimo.
 <br>  
 <img width="736" height="309" alt="image" src="https://github.com/user-attachments/assets/7a6fba25-9e39-41f5-b889-5110d5726f40" />
 <br>  
+<br>  
 <img width="678" height="475" alt="image" src="https://github.com/user-attachments/assets/f1a537e6-7408-4aaf-b1ce-859383f584ef" />
 <br>  
 <br>  
